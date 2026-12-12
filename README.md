@@ -1,21 +1,18 @@
-# Google_play_store_Analysis
-Google_play_store data  Analysis using python , panadas and seaborn
-Google Play Store Analysis
+Google Play Store Analysis 📱
 
 Project Overview
 
-This project focuses on analyzing Google Play Store data using Python. The main aim is to understand app categories, ratings, installs, reviews, pricing, and other important trends.
+This project focuses on analyzing Google Play Store data using Python to understand app performance, ratings, reviews, categories, and installations.
 
 Objectives
 
-- Analyze different app categories.
-- Identify apps with the highest installs and reviews.
-- Compare free and paid applications.
-- Analyze app ratings and content ratings.
-- Understand the relationship between installs and reviews.
-- Find useful insights from the dataset.
+- Analyze Google Play Store applications.
+- Understand app ratings and reviews.
+- Compare Free and Paid applications.
+- Identify popular app categories.
+- Analyze app installations and sizes.
 
-Tools & Technologies
+Technologies Used
 
 - Python
 - Google Colab
@@ -24,30 +21,35 @@ Tools & Technologies
 - Matplotlib
 - Seaborn
 
-Project Workflow
+Data Cleaning
 
-1. Imported the Google Play Store dataset.
-2. Explored and cleaned the dataset.
-3. Handled missing and duplicate values.
-4. Performed Exploratory Data Analysis (EDA).
-5. Created visualizations using Matplotlib and Seaborn.
-6. Analyzed app categories, ratings, installs, reviews, and prices.
-7. Generated insights and conclusions.
+- Handled missing values.
+- Removed duplicate records.
+- Converted columns into appropriate data types.
+- Prepared the cleaned dataset for analysis.
 
-Key Analysis
+Exploratory Data Analysis (EDA)
 
-- Category-wise app analysis
-- Top apps by installs and reviews
-- Average ratings by category
-- Free vs Paid app distribution
-- Content rating analysis
-- App size and price distribution
-- Correlation between installs and reviews
+- Top 10 Apps by Rating
+- Top 10 App Categories
+- Free vs Paid Apps
+- Top 10 Most Installed Apps
+- App Size Distribution
+- Content Rating Analysis
+- Top Apps by Reviews
+
+Data Visualization
+
+Created charts using Matplotlib and Seaborn to understand trends and patterns in the dataset.
 
 Conclusion
 
-This project helped me understand Google Play Store data through data cleaning, exploratory data analysis, and visualization. It provided useful insights into app performance and user preferences.
+This project helped explore Google Play Store applications and understand their ratings, popularity, reviews, and category distribution through data analysis and visualization.
 
 Author
 
-Data Analytics Intern
+Neha Bansode
+
+Project Type
+
+Data Analytics Internship Project
